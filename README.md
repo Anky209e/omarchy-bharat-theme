@@ -36,3 +36,5 @@ omarchy theme set "Bharat"
 ```
 
 Use `omarchy theme bg next` to cycle through the 18 wallpapers or open the background picker to choose one.
+
+> Got these wallpapers from here [Notion Link](https://app.notion.com/p/20-Indian-halftone-backgrounds-use-them-in-your-projects-42963102929e8030a114fd28a750d2b7)
